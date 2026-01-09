@@ -1,0 +1,1 @@
+DROP TABLE trx_in_detail;
